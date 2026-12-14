@@ -29,7 +29,6 @@
   <meta name="twitter:image" content="https://framerusercontent.com/images/Cgt3FLliRxn5YCbNSql3cqgHW6Y.png">
 
 
-  <script>try { if (localStorage.getItem("__framer_force_showing_editorbar_since")) { const n = document.createElement("link"); n.rel = "modulepreload"; n.href = "https://framer.com/edit/init.mjs"; document.head.appendChild(n) } } catch (e) { }</script>
   <script>((s, k, r) => { let a = new Set, l = new Set, f = !1; function F() { f = !1; let e = [...l]; l.clear(); for (let n of e) n() } function w(e) { l.add(e), !f && (f = !0, requestAnimationFrame(F)) } function D() { for (; a.size;) { let e = a.values().next().value; a.delete(e), e() } } let M = "scheduler" in s && "postTask" in scheduler ? e => { scheduler.postTask(e, { priority: "background" }) } : e => setTimeout(e, 1), P = new Promise(e => { s.addEventListener("load", () => { e() }) }).then(() => { P = void 0 }), B = "scheduling" in navigator && typeof navigator.scheduling?.isInputPending == "function" ? navigator.scheduling.isInputPending.bind(navigator.scheduling) : () => !1; async function U(e, n) { a.add(e); let t; if (n && r.readyState !== "complete" && await P, !a.has(e)) return; if (r.hidden) { a.delete(e), e(); return } let i = () => { M(() => { a.delete(e) && e() }) }; w(() => { B() ? w(i) : i() }) } function c(e, n = !1) { if (r.hidden) { e(); return } U(e, n) } let p, g; async function A() { return new Promise(e => { let n = () => { a.delete(e), e() }; g = n, setTimeout(n, 150), a.add(e) }) } function j(e) { e.button === 0 && (p = A()) } function v() { p = void 0, g?.(), g = void 0 } r.addEventListener("mousedown", j, !0), r.addEventListener("click", v, !0), r.addEventListener("visibilitychange", () => { r.hidden && (D(), v()) }, !0), r.addEventListener("pagehide", () => { v(), D() }, !0); let S = r.addEventListener, T = r.removeEventListener, C = ["click", "auxclick", "mousedown", "keyup", "submit"]; function I(e, n) { let t = [], i = [], o; for (o in e) { if (typeof e[o] == "function") continue; let u = n[o]; u === void 0 ? i.push(o) : e[o] !== u && t.push(o) } (t.length || i.length) && console.log(`Different: ${t.join(", ")}`, `Missing: ${i.join(", ")}`) } let m = new WeakMap; function W(e) { let n = m.get(e); if (n) return n; let t = async function (o) { let u; o.type === "mousedown" && o.button === 0 && await p, c(() => { typeof e == "function" ? e.call(this, o) : e.handleEvent(o) }) }; return m.set(e, t), t } r.addEventListener = function (e, n, t) { if (n && C.includes(e)) { S.call(this, e, W(n), t); return } S.call(this, e, n, t) }, r.removeEventListener = function (e, n, t) { T.call(this, e, n, t); let i = n && m.get(n); i && T.call(this, e, i, t) }; function _(e) { return function (...t) { return c(() => { e.apply(this, t) }, !0), !0 } } function G(e) { if (e.__f) return; let n = e.push; Object.defineProperty(e, "push", { enumerable: !0, get() { return n }, set(t) { t !== n && (n = t ? _(t) : void 0) } }), Object.defineProperty(e, "__f", { enumerable: !1, value: !0 }) } function V() { let e = s.dataLayer; e && (G(e), Object.defineProperty(s, "dataLayer", { enumerable: !0, get() { return e }, set(n) { n !== e && (e = n, e && G(e)) } })) } let y = new MutationObserver(() => { if (r.readyState === "complete" && !("dataLayer" in s)) { y.disconnect(); return } "dataLayer" in s && (y.disconnect(), V()) }); y.observe(r.documentElement, { childList: !0, subtree: !0 }); function L(e, n) { let t = e.__proto__[n] ?? e[n], i, o = 0; function u(d) { let E = o++; function x(...O) { (i === void 0 || E >= i) && t.apply(this, O), d && c(() => { let b = i; i = b === void 0 ? E : Math.max(b, E); try { d.apply(this, O) } finally { i = b } }) } return x } let h = u(); Object.defineProperty(e, n, { enumerable: !0, get() { return h }, set(d) { d !== h && (h = d ? u(d) : void 0) } }) } L(k, "pushState"), L(k, "replaceState"), L(HTMLFormElement.prototype, "submit") })(window, window.history, document);
   </script>
   <!-- Start of headStart -->
@@ -1008,23 +1007,6 @@
       body {
         --token-259d8c78-fccd-4e6b-bbb0-32a9dcab750e: #071c2ed9
       }
-    }
-
-    @supports (z-index:calc(infinity)) {
-      #__framer-badge-container {
-        --infinity: infinity
-      }
-    }
-
-    #__framer-badge-container {
-      pointer-events: none;
-      width: 100%;
-      z-index: calc(var(--infinity, 2147480000));
-      justify-content: flex-end;
-      padding: 20px;
-      display: flex;
-      position: fixed;
-      bottom: 0
     }
 
     body {
@@ -2126,7 +2108,7 @@
       --border-style: solid;
       --border-top-width: 0px;
       background: linear-gradient(180deg, var(--token-ef8ecd6d-5204-4f29-b3b7-2d4dc011513a, #000) 0%, var(--token-d22f0868-8c79-43bb-98c5-f93163ec74ff, #1b2228) 100%);
-      max-width: 1600px;
+      max-width: 1920px;
       height: min-content;
       overflow: var(--overflow-clip-fallback, clip);
       flex-flow: column;
@@ -2149,7 +2131,7 @@
       align-items: flex-start;
       gap: 48px;
       width: 100%;
-      max-width: 1080px;
+      max-width: 1320px;
       height: min-content;
       padding: 180px 0 0;
       display: flex;
@@ -2832,7 +2814,7 @@
       --border-style: solid;
       --border-top-width: 0px;
       background-color: var(--token-ef8ecd6d-5204-4f29-b3b7-2d4dc011513a, #000912);
-      max-width: 1600px;
+      max-width: 1920px;
       height: min-content;
       overflow: var(--overflow-clip-fallback, clip);
       flex-flow: column;
@@ -2854,7 +2836,7 @@
       align-items: flex-start;
       gap: 48px;
       width: 100%;
-      max-width: 1080px;
+      max-width: 1320px;
       height: min-content;
       padding: 64px 0;
       display: flex;
@@ -3388,7 +3370,7 @@
     }
 
     .framer-FfgVM .framer-tk7xlw {
-      max-width: 1080px;
+      max-width: 1320px;
       height: min-content;
       overflow: var(--overflow-clip-fallback, clip);
       flex-flow: column;
@@ -3820,7 +3802,7 @@
       --border-right-width: 1px;
       --border-style: solid;
       --border-top-width: 0px;
-      max-width: 1600px;
+      max-width: 1920px;
       height: min-content;
       overflow: var(--overflow-clip-fallback, clip);
       flex-flow: row;
@@ -3877,7 +3859,7 @@
       align-items: center;
       gap: 80px;
       width: 1px;
-      max-width: 1080px;
+      max-width: 1320px;
       height: min-content;
       padding: 160px 0 0;
       display: flex;
@@ -4046,7 +4028,7 @@
       z-index: 10;
       flex: none;
       width: 85%;
-      max-width: 1600px;
+      max-width: 1920px;
       height: auto;
       max-height: 90%;
       position: fixed;
@@ -4560,7 +4542,7 @@
       align-items: center;
       gap: 0;
       width: 100%;
-      max-width: 1600px;
+      max-width: 1920px;
       height: min-content;
       padding: 0 24px;
       display: flex;
@@ -4575,7 +4557,7 @@
       align-items: center;
       gap: 80px;
       width: 1px;
-      max-width: 1080px;
+      max-width: 1320px;
       height: min-content;
       padding: 180px 0;
       display: flex;
@@ -4817,7 +4799,7 @@
       align-items: center;
       gap: 80px;
       width: 1px;
-      max-width: 1080px;
+      max-width: 1320px;
       height: 797px;
       padding: 180px 0;
       display: flex;
@@ -4850,7 +4832,7 @@
       align-items: center;
       gap: 0;
       width: 100%;
-      max-width: 1600px;
+      max-width: 1920px;
       height: min-content;
       padding: 0 24px;
       display: flex;
@@ -4868,7 +4850,7 @@
       align-items: flex-start;
       gap: 64px;
       width: 100%;
-      max-width: 1080px;
+      max-width: 1320px;
       height: min-content;
       padding: 180px 0;
       display: flex;
@@ -4984,7 +4966,7 @@
       --border-style: solid;
       --border-top-width: 0px;
       background-color: var(--token-ef8ecd6d-5204-4f29-b3b7-2d4dc011513a, #000912);
-      max-width: 1600px;
+      max-width: 1920px;
       height: min-content;
       overflow: var(--overflow-clip-fallback, clip);
       flex-flow: column;
@@ -5020,7 +5002,7 @@
       align-items: flex-start;
       gap: 64px;
       width: 1px;
-      max-width: 1080px;
+      max-width: 1320px;
       height: min-content;
       padding: 180px 0;
       display: flex;
@@ -5132,7 +5114,7 @@
       align-items: center;
       gap: 24px;
       width: 100%;
-      max-width: 1600px;
+      max-width: 1920px;
       height: min-content;
       padding: 0 40px;
       display: flex;
@@ -5147,7 +5129,7 @@
       align-items: flex-start;
       gap: 64px;
       width: 100%;
-      max-width: 1080px;
+      max-width: 1320px;
       height: min-content;
       padding: 180px 0 0;
       display: flex;
@@ -5461,7 +5443,7 @@
       align-items: flex-start;
       gap: 64px;
       width: 100%;
-      max-width: 1080px;
+      max-width: 1320px;
       height: min-content;
       padding: 180px 0;
       display: flex;
@@ -5635,7 +5617,7 @@
       align-items: flex-start;
       gap: 0;
       width: 100%;
-      max-width: 1080px;
+      max-width: 1320px;
       height: min-content;
       padding: 180px 0;
       display: flex;
@@ -5661,7 +5643,7 @@
       align-items: center;
       gap: 36px;
       width: 100%;
-      max-width: 1080px;
+      max-width: 1320px;
       height: min-content;
       padding: 0;
       display: flex;
@@ -8313,7 +8295,7 @@
       --framer-text-wrap-override: balance;
       flex: none;
       width: 100%;
-      max-width: 1228px;
+      max-width: 1440px;
       height: auto;
       position: relative
     }
@@ -8496,7 +8478,7 @@
     .framer-fqY5H .framer-19rxd04-container {
       flex: none;
       width: 100%;
-      max-width: 1228px;
+      max-width: 1440px;
       height: auto;
       position: relative
     }
@@ -8674,7 +8656,7 @@
     }
 
     .framer-hlWhF.framer-fiup9b {
-      max-width: 1228px;
+      max-width: 1440px;
       height: min-content;
       padding: var(--19tqfgx);
       flex-flow: row;
@@ -10224,18 +10206,9 @@
   </style><!-- Start of headEnd -->
 
   <!-- End of headEnd -->
-
-  <style>
-    #__framer-badge-container,
-    .framer-1px5wmp-container {
-      display: none !important
-    }
-  </style>
-<style>#__framer-badge-container,.framer-1px5wmp-container{display:none!important}</style><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><link rel="apple-touch-icon" href="/assets/favicon.svg"></head>
+<style>#__framer-editorbar,#__framer-badge-container,.framer-1px5wmp-container{display:none!important}</style><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><link rel="apple-touch-icon" href="/assets/favicon.svg"></head>
 
 <body>
-  <script async src="https://events.framer.com/script?v=2"
-    data-fid="fa0b9164cbb40c533724b9d851e246b33cc4e69eb81683c3488a56ac60e3dc1a" data-no-nt></script>
   <!-- Start of bodyStart -->
 
   <!-- End of bodyStart -->
@@ -10434,7 +10407,7 @@
             style="opacity:0.001;transform:none">
             <div style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
               data-framer-background-image-wrapper="true"><img decoding="async" width="2564" height="1900"
-                sizes="(min-width: 1282px) min(100vw, 1600px), (min-width: 1280px) and (max-width: 1281.98px) min(100vw, 1600px), (min-width: 810px) and (max-width: 1279.98px) min(100vw, 1600px), (max-width: 809.98px) min(100vw, 1600px)"
+                sizes="(min-width: 1282px) min(100vw, 1920px), (min-width: 1280px) and (max-width: 1281.98px) min(100vw, 1920px), (min-width: 810px) and (max-width: 1279.98px) min(100vw, 1920px), (max-width: 809.98px) min(100vw, 1920px)"
                 srcset="https://framerusercontent.com/images/Qsb8os1gRDnAl5kWmArHWbYJ0.png?scale-down-to=512&amp;width=2564&amp;height=1900 512w,https://framerusercontent.com/images/Qsb8os1gRDnAl5kWmArHWbYJ0.png?scale-down-to=1024&amp;width=2564&amp;height=1900 1024w,https://framerusercontent.com/images/Qsb8os1gRDnAl5kWmArHWbYJ0.png?scale-down-to=2048&amp;width=2564&amp;height=1900 2048w,https://framerusercontent.com/images/Qsb8os1gRDnAl5kWmArHWbYJ0.png?width=2564&amp;height=1900 2564w"
                 src="https://framerusercontent.com/images/Qsb8os1gRDnAl5kWmArHWbYJ0.png?width=2564&amp;height=1900" alt
                 style="display:block;width:100%;height:100%;border-radius:inherit;corner-shape:inherit;object-position:center;object-fit:cover">
@@ -10445,7 +10418,7 @@
               style="will-change:transform;opacity:0.001;transform:translateY(72px)">
               <div style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                 data-framer-background-image-wrapper="true"><img decoding="async" width="2932" height="1088"
-                  sizes="(min-width: 1282px) min(100vw, 1600px), (min-width: 1280px) and (max-width: 1281.98px) min(100vw, 1600px), (min-width: 810px) and (max-width: 1279.98px) min(100vw, 1600px), (max-width: 809.98px) calc(min(100vw, 1600px) + 480px)"
+                  sizes="(min-width: 1282px) min(100vw, 1920px), (min-width: 1280px) and (max-width: 1281.98px) min(100vw, 1920px), (min-width: 810px) and (max-width: 1279.98px) min(100vw, 1920px), (max-width: 809.98px) calc(min(100vw, 1920px) + 480px)"
                   srcset="https://framerusercontent.com/images/IJke0V1WAsdnwBwMgxZXOzY2oKY.png?scale-down-to=512&amp;width=2932&amp;height=1088 512w,https://framerusercontent.com/images/IJke0V1WAsdnwBwMgxZXOzY2oKY.png?scale-down-to=1024&amp;width=2932&amp;height=1088 1024w,https://framerusercontent.com/images/IJke0V1WAsdnwBwMgxZXOzY2oKY.png?scale-down-to=2048&amp;width=2932&amp;height=1088 2048w,https://framerusercontent.com/images/IJke0V1WAsdnwBwMgxZXOzY2oKY.png?width=2932&amp;height=1088 2932w"
                   src="https://framerusercontent.com/images/IJke0V1WAsdnwBwMgxZXOzY2oKY.png?width=2932&amp;height=1088"
                   alt="Transparent image of grass hills"
@@ -10458,7 +10431,7 @@
               style="will-change:transform;opacity:1;transform:translateY(48px)">
               <div style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                 data-framer-background-image-wrapper="true"><img decoding="async" width="2918" height="1002"
-                  sizes="(min-width: 1282px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 1280px) and (max-width: 1281.98px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 810px) and (max-width: 1279.98px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 720px) - 24px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 720px) - 24px) / 2, 1px) + 1409px)), (max-width: 809.98px) max(calc(min(100vw, 1600px) + 304px), calc(min(100vw, 1600px) - 2px), calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 1179px), calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 1409px))"
+                  sizes="(min-width: 1282px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 1280px) and (max-width: 1281.98px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 810px) and (max-width: 1279.98px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 720px) - 24px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 720px) - 24px) / 2, 1px) + 1409px)), (max-width: 809.98px) max(calc(min(100vw, 1920px) + 304px), calc(min(100vw, 1920px) - 2px), calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 1179px), calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 1409px))"
                   srcset="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=512&amp;width=2918&amp;height=1002 512w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=1024&amp;width=2918&amp;height=1002 1024w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=2048&amp;width=2918&amp;height=1002 2048w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002 2918w"
                   src="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002"
                   alt="Transparent image of grass hills"
@@ -10700,7 +10673,7 @@
               style="opacity:1;transform:translateY(36px)">
               <div style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                 data-framer-background-image-wrapper="true"><img decoding="async" width="2922" height="578"
-                  sizes="(min-width: 1282px) calc(min(100vw, 1600px) + 76px), (min-width: 1280px) and (max-width: 1281.98px) calc(min(100vw, 1600px) + 76px), (min-width: 810px) and (max-width: 1279.98px) calc(min(100vw, 1600px) + 76px), (max-width: 809.98px) calc(min(100vw, 1600px) + 240px)"
+                  sizes="(min-width: 1282px) calc(min(100vw, 1920px) + 76px), (min-width: 1280px) and (max-width: 1281.98px) calc(min(100vw, 1920px) + 76px), (min-width: 810px) and (max-width: 1279.98px) calc(min(100vw, 1920px) + 76px), (max-width: 809.98px) calc(min(100vw, 1920px) + 240px)"
                   srcset="https://framerusercontent.com/images/oXE6VxzDFiZeZv3Sz8WSGhHSXQ.png?scale-down-to=512&amp;width=2922&amp;height=578 512w,https://framerusercontent.com/images/oXE6VxzDFiZeZv3Sz8WSGhHSXQ.png?scale-down-to=1024&amp;width=2922&amp;height=578 1024w,https://framerusercontent.com/images/oXE6VxzDFiZeZv3Sz8WSGhHSXQ.png?scale-down-to=2048&amp;width=2922&amp;height=578 2048w,https://framerusercontent.com/images/oXE6VxzDFiZeZv3Sz8WSGhHSXQ.png?width=2922&amp;height=578 2922w"
                   src="https://framerusercontent.com/images/oXE6VxzDFiZeZv3Sz8WSGhHSXQ.png?width=2922&amp;height=578"
                   alt="Transparent image of grass hills"
@@ -10717,7 +10690,7 @@
         <section as="section" class="framer-15fllh3" data-border="true" data-framer-name="intro" id="how-it-works">
           <div style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
             data-framer-background-image-wrapper="true"><img decoding="async" width="1200" height="896"
-              sizes="(min-width: 1282px) min(100vw, 1600px), (min-width: 1280px) and (max-width: 1281.98px) min(100vw, 1600px), (min-width: 810px) and (max-width: 1279.98px) min(100vw, 1600px), (max-width: 809.98px) min(100vw, 1600px)"
+              sizes="(min-width: 1282px) min(100vw, 1920px), (min-width: 1280px) and (max-width: 1281.98px) min(100vw, 1920px), (min-width: 810px) and (max-width: 1279.98px) min(100vw, 1920px), (max-width: 809.98px) min(100vw, 1920px)"
               srcset="https://framerusercontent.com/images/zLyWMsc9A4AuqRuuuYHEjniatT4.png?scale-down-to=512&amp;width=1200&amp;height=896 512w,https://framerusercontent.com/images/zLyWMsc9A4AuqRuuuYHEjniatT4.png?scale-down-to=1024&amp;width=1200&amp;height=896 1024w,https://framerusercontent.com/images/zLyWMsc9A4AuqRuuuYHEjniatT4.png?width=1200&amp;height=896 1200w"
               src="https://framerusercontent.com/images/zLyWMsc9A4AuqRuuuYHEjniatT4.png?width=1200&amp;height=896" alt
               style="display:block;width:100%;height:100%;border-radius:inherit;corner-shape:inherit;object-position:center;object-fit:cover">
@@ -10963,7 +10936,7 @@
         <section as="section" class="framer-95w5xq" data-border="true" data-framer-name="features" id="features">
           <div style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
             data-framer-background-image-wrapper="true"><img decoding="async" width="1200" height="896"
-              sizes="(min-width: 1282px) min(100vw, 1600px), (min-width: 1280px) and (max-width: 1281.98px) min(100vw, 1600px), (min-width: 810px) and (max-width: 1279.98px) min(100vw, 1600px), (max-width: 809.98px) min(100vw, 1600px)"
+              sizes="(min-width: 1282px) min(100vw, 1920px), (min-width: 1280px) and (max-width: 1281.98px) min(100vw, 1920px), (min-width: 810px) and (max-width: 1279.98px) min(100vw, 1920px), (max-width: 809.98px) min(100vw, 1920px)"
               srcset="https://framerusercontent.com/images/zLyWMsc9A4AuqRuuuYHEjniatT4.png?scale-down-to=512&amp;width=1200&amp;height=896 512w,https://framerusercontent.com/images/zLyWMsc9A4AuqRuuuYHEjniatT4.png?scale-down-to=1024&amp;width=1200&amp;height=896 1024w,https://framerusercontent.com/images/zLyWMsc9A4AuqRuuuYHEjniatT4.png?width=1200&amp;height=896 1200w"
               src="https://framerusercontent.com/images/zLyWMsc9A4AuqRuuuYHEjniatT4.png?width=1200&amp;height=896" alt
               style="display:block;width:100%;height:100%;border-radius:inherit;corner-shape:inherit;object-position:center;object-fit:cover">
@@ -11158,7 +11131,7 @@
                               style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                               data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy"
                                 width="2500" height="1406"
-                                sizes="(min-width: 1282px) max(min(min(100vw, 1600px) - 48px, 1080px), 1px), (min-width: 1280px) and (max-width: 1281.98px) max(min(min(100vw, 1600px) - 48px, 1080px), 1px), (min-width: 810px) and (max-width: 1279.98px) max(min(min(100vw, 1600px) - 48px, 720px), 1px), (max-width: 809.98px) max(min(min(100vw, 1600px) - 48px, 720px), 1px)"
+                                sizes="(min-width: 1282px) max(min(min(100vw, 1920px) - 48px, 1080px), 1px), (min-width: 1280px) and (max-width: 1281.98px) max(min(min(100vw, 1920px) - 48px, 1080px), 1px), (min-width: 810px) and (max-width: 1279.98px) max(min(min(100vw, 1920px) - 48px, 720px), 1px), (max-width: 809.98px) max(min(min(100vw, 1920px) - 48px, 720px), 1px)"
                                 srcset="https://framerusercontent.com/images/iu0zzMahNogwrphBmk8hUrLDkOc.png?scale-down-to=512&amp;width=2500&amp;height=1406 512w,https://framerusercontent.com/images/iu0zzMahNogwrphBmk8hUrLDkOc.png?scale-down-to=1024&amp;width=2500&amp;height=1406 1024w,https://framerusercontent.com/images/iu0zzMahNogwrphBmk8hUrLDkOc.png?scale-down-to=2048&amp;width=2500&amp;height=1406 2048w,https://framerusercontent.com/images/iu0zzMahNogwrphBmk8hUrLDkOc.png?width=2500&amp;height=1406 2500w"
                                 src="https://framerusercontent.com/images/iu0zzMahNogwrphBmk8hUrLDkOc.png?width=2500&amp;height=1406"
                                 alt
@@ -11170,7 +11143,7 @@
                               style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                               data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy"
                                 width="2500" height="1406"
-                                sizes="(min-width: 1282px) max(min(min(100vw, 1600px) - 48px, 1080px), 1px), (min-width: 1280px) and (max-width: 1281.98px) max(min(min(100vw, 1600px) - 48px, 1080px), 1px), (min-width: 810px) and (max-width: 1279.98px) max(min(min(100vw, 1600px) - 48px, 720px), 1px), (max-width: 809.98px) max(min(min(100vw, 1600px) - 48px, 720px), 1px)"
+                                sizes="(min-width: 1282px) max(min(min(100vw, 1920px) - 48px, 1080px), 1px), (min-width: 1280px) and (max-width: 1281.98px) max(min(min(100vw, 1920px) - 48px, 1080px), 1px), (min-width: 810px) and (max-width: 1279.98px) max(min(min(100vw, 1920px) - 48px, 720px), 1px), (max-width: 809.98px) max(min(min(100vw, 1920px) - 48px, 720px), 1px)"
                                 srcset="https://framerusercontent.com/images/9FsQhhdBYmQudIIxefHd6H6NZXE.png?scale-down-to=512&amp;width=2500&amp;height=1406 512w,https://framerusercontent.com/images/9FsQhhdBYmQudIIxefHd6H6NZXE.png?scale-down-to=1024&amp;width=2500&amp;height=1406 1024w,https://framerusercontent.com/images/9FsQhhdBYmQudIIxefHd6H6NZXE.png?scale-down-to=2048&amp;width=2500&amp;height=1406 2048w,https://framerusercontent.com/images/9FsQhhdBYmQudIIxefHd6H6NZXE.png?width=2500&amp;height=1406 2500w"
                                 src="https://framerusercontent.com/images/9FsQhhdBYmQudIIxefHd6H6NZXE.png?width=2500&amp;height=1406"
                                 alt
@@ -11182,7 +11155,7 @@
                               style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                               data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy"
                                 width="2500" height="1406"
-                                sizes="(min-width: 1282px) max(min(min(100vw, 1600px) - 48px, 1080px), 1px), (min-width: 1280px) and (max-width: 1281.98px) max(min(min(100vw, 1600px) - 48px, 1080px), 1px), (min-width: 810px) and (max-width: 1279.98px) max(min(min(100vw, 1600px) - 48px, 720px), 1px), (max-width: 809.98px) max(min(min(100vw, 1600px) - 48px, 720px), 1px)"
+                                sizes="(min-width: 1282px) max(min(min(100vw, 1920px) - 48px, 1080px), 1px), (min-width: 1280px) and (max-width: 1281.98px) max(min(min(100vw, 1920px) - 48px, 1080px), 1px), (min-width: 810px) and (max-width: 1279.98px) max(min(min(100vw, 1920px) - 48px, 720px), 1px), (max-width: 809.98px) max(min(min(100vw, 1920px) - 48px, 720px), 1px)"
                                 srcset="https://framerusercontent.com/images/f5PffnpSaNMLiFG4T7eUeD70QeA.png?scale-down-to=512&amp;width=2500&amp;height=1406 512w,https://framerusercontent.com/images/f5PffnpSaNMLiFG4T7eUeD70QeA.png?scale-down-to=1024&amp;width=2500&amp;height=1406 1024w,https://framerusercontent.com/images/f5PffnpSaNMLiFG4T7eUeD70QeA.png?scale-down-to=2048&amp;width=2500&amp;height=1406 2048w,https://framerusercontent.com/images/f5PffnpSaNMLiFG4T7eUeD70QeA.png?width=2500&amp;height=1406 2500w"
                                 src="https://framerusercontent.com/images/f5PffnpSaNMLiFG4T7eUeD70QeA.png?width=2500&amp;height=1406"
                                 alt
@@ -11194,7 +11167,7 @@
                               style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                               data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy"
                                 width="2500" height="1406"
-                                sizes="(min-width: 1282px) calc(max(min(min(100vw, 1600px) - 48px, 1080px), 1px) + 14px), (min-width: 1280px) and (max-width: 1281.98px) calc(max(min(min(100vw, 1600px) - 48px, 1080px), 1px) + 14px), (min-width: 810px) and (max-width: 1279.98px) calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 14px), (max-width: 809.98px) calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 14px)"
+                                sizes="(min-width: 1282px) calc(max(min(min(100vw, 1920px) - 48px, 1080px), 1px) + 14px), (min-width: 1280px) and (max-width: 1281.98px) calc(max(min(min(100vw, 1920px) - 48px, 1080px), 1px) + 14px), (min-width: 810px) and (max-width: 1279.98px) calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 14px), (max-width: 809.98px) calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 14px)"
                                 srcset="https://framerusercontent.com/images/Skxab0j6ODsJUhLSw7ug47SMg.png?scale-down-to=512&amp;width=2500&amp;height=1406 512w,https://framerusercontent.com/images/Skxab0j6ODsJUhLSw7ug47SMg.png?scale-down-to=1024&amp;width=2500&amp;height=1406 1024w,https://framerusercontent.com/images/Skxab0j6ODsJUhLSw7ug47SMg.png?scale-down-to=2048&amp;width=2500&amp;height=1406 2048w,https://framerusercontent.com/images/Skxab0j6ODsJUhLSw7ug47SMg.png?width=2500&amp;height=1406 2500w"
                                 src="https://framerusercontent.com/images/Skxab0j6ODsJUhLSw7ug47SMg.png?width=2500&amp;height=1406"
                                 alt
@@ -11407,7 +11380,7 @@
                               style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                               data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy"
                                 width="2500" height="1406"
-                                sizes="(min-width: 1282px) max(min(min(100vw, 1600px) - 48px, 1080px), 1px), (min-width: 1280px) and (max-width: 1281.98px) max(min(min(100vw, 1600px) - 48px, 1080px), 1px), (min-width: 810px) and (max-width: 1279.98px) max(min(min(100vw, 1600px) - 48px, 720px), 1px), (max-width: 809.98px) max(min(min(100vw, 1600px) - 48px, 720px), 1px)"
+                                sizes="(min-width: 1282px) max(min(min(100vw, 1920px) - 48px, 1080px), 1px), (min-width: 1280px) and (max-width: 1281.98px) max(min(min(100vw, 1920px) - 48px, 1080px), 1px), (min-width: 810px) and (max-width: 1279.98px) max(min(min(100vw, 1920px) - 48px, 720px), 1px), (max-width: 809.98px) max(min(min(100vw, 1920px) - 48px, 720px), 1px)"
                                 srcset="https://framerusercontent.com/images/iu0zzMahNogwrphBmk8hUrLDkOc.png?scale-down-to=512&amp;width=2500&amp;height=1406 512w,https://framerusercontent.com/images/iu0zzMahNogwrphBmk8hUrLDkOc.png?scale-down-to=1024&amp;width=2500&amp;height=1406 1024w,https://framerusercontent.com/images/iu0zzMahNogwrphBmk8hUrLDkOc.png?scale-down-to=2048&amp;width=2500&amp;height=1406 2048w,https://framerusercontent.com/images/iu0zzMahNogwrphBmk8hUrLDkOc.png?width=2500&amp;height=1406 2500w"
                                 src="https://framerusercontent.com/images/iu0zzMahNogwrphBmk8hUrLDkOc.png?width=2500&amp;height=1406"
                                 alt
@@ -11419,7 +11392,7 @@
                               style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                               data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy"
                                 width="2500" height="1406"
-                                sizes="(min-width: 1282px) max(min(min(100vw, 1600px) - 48px, 1080px), 1px), (min-width: 1280px) and (max-width: 1281.98px) max(min(min(100vw, 1600px) - 48px, 1080px), 1px), (min-width: 810px) and (max-width: 1279.98px) max(min(min(100vw, 1600px) - 48px, 720px), 1px), (max-width: 809.98px) max(min(min(100vw, 1600px) - 48px, 720px), 1px)"
+                                sizes="(min-width: 1282px) max(min(min(100vw, 1920px) - 48px, 1080px), 1px), (min-width: 1280px) and (max-width: 1281.98px) max(min(min(100vw, 1920px) - 48px, 1080px), 1px), (min-width: 810px) and (max-width: 1279.98px) max(min(min(100vw, 1920px) - 48px, 720px), 1px), (max-width: 809.98px) max(min(min(100vw, 1920px) - 48px, 720px), 1px)"
                                 srcset="https://framerusercontent.com/images/9FsQhhdBYmQudIIxefHd6H6NZXE.png?scale-down-to=512&amp;width=2500&amp;height=1406 512w,https://framerusercontent.com/images/9FsQhhdBYmQudIIxefHd6H6NZXE.png?scale-down-to=1024&amp;width=2500&amp;height=1406 1024w,https://framerusercontent.com/images/9FsQhhdBYmQudIIxefHd6H6NZXE.png?scale-down-to=2048&amp;width=2500&amp;height=1406 2048w,https://framerusercontent.com/images/9FsQhhdBYmQudIIxefHd6H6NZXE.png?width=2500&amp;height=1406 2500w"
                                 src="https://framerusercontent.com/images/9FsQhhdBYmQudIIxefHd6H6NZXE.png?width=2500&amp;height=1406"
                                 alt
@@ -11431,7 +11404,7 @@
                               style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                               data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy"
                                 width="2500" height="1406"
-                                sizes="(min-width: 1282px) max(min(min(100vw, 1600px) - 48px, 1080px), 1px), (min-width: 1280px) and (max-width: 1281.98px) max(min(min(100vw, 1600px) - 48px, 1080px), 1px), (min-width: 810px) and (max-width: 1279.98px) max(min(min(100vw, 1600px) - 48px, 720px), 1px), (max-width: 809.98px) max(min(min(100vw, 1600px) - 48px, 720px), 1px)"
+                                sizes="(min-width: 1282px) max(min(min(100vw, 1920px) - 48px, 1080px), 1px), (min-width: 1280px) and (max-width: 1281.98px) max(min(min(100vw, 1920px) - 48px, 1080px), 1px), (min-width: 810px) and (max-width: 1279.98px) max(min(min(100vw, 1920px) - 48px, 720px), 1px), (max-width: 809.98px) max(min(min(100vw, 1920px) - 48px, 720px), 1px)"
                                 srcset="https://framerusercontent.com/images/f5PffnpSaNMLiFG4T7eUeD70QeA.png?scale-down-to=512&amp;width=2500&amp;height=1406 512w,https://framerusercontent.com/images/f5PffnpSaNMLiFG4T7eUeD70QeA.png?scale-down-to=1024&amp;width=2500&amp;height=1406 1024w,https://framerusercontent.com/images/f5PffnpSaNMLiFG4T7eUeD70QeA.png?scale-down-to=2048&amp;width=2500&amp;height=1406 2048w,https://framerusercontent.com/images/f5PffnpSaNMLiFG4T7eUeD70QeA.png?width=2500&amp;height=1406 2500w"
                                 src="https://framerusercontent.com/images/f5PffnpSaNMLiFG4T7eUeD70QeA.png?width=2500&amp;height=1406"
                                 alt
@@ -11443,7 +11416,7 @@
                               style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                               data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy"
                                 width="2500" height="1406"
-                                sizes="(min-width: 1282px) calc(max(min(min(100vw, 1600px) - 48px, 1080px), 1px) + 14px), (min-width: 1280px) and (max-width: 1281.98px) calc(max(min(min(100vw, 1600px) - 48px, 1080px), 1px) + 14px), (min-width: 810px) and (max-width: 1279.98px) calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 14px), (max-width: 809.98px) calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 14px)"
+                                sizes="(min-width: 1282px) calc(max(min(min(100vw, 1920px) - 48px, 1080px), 1px) + 14px), (min-width: 1280px) and (max-width: 1281.98px) calc(max(min(min(100vw, 1920px) - 48px, 1080px), 1px) + 14px), (min-width: 810px) and (max-width: 1279.98px) calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 14px), (max-width: 809.98px) calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 14px)"
                                 srcset="https://framerusercontent.com/images/Skxab0j6ODsJUhLSw7ug47SMg.png?scale-down-to=512&amp;width=2500&amp;height=1406 512w,https://framerusercontent.com/images/Skxab0j6ODsJUhLSw7ug47SMg.png?scale-down-to=1024&amp;width=2500&amp;height=1406 1024w,https://framerusercontent.com/images/Skxab0j6ODsJUhLSw7ug47SMg.png?scale-down-to=2048&amp;width=2500&amp;height=1406 2048w,https://framerusercontent.com/images/Skxab0j6ODsJUhLSw7ug47SMg.png?width=2500&amp;height=1406 2500w"
                                 src="https://framerusercontent.com/images/Skxab0j6ODsJUhLSw7ug47SMg.png?width=2500&amp;height=1406"
                                 alt
@@ -11516,7 +11489,7 @@
                               style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                               data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy"
                                 width="2500" height="1406"
-                                sizes="(min-width: 1282px) max(min(min(100vw, 1600px) - 48px, 1080px), 1px), (min-width: 1280px) and (max-width: 1281.98px) max(min(min(100vw, 1600px) - 48px, 1080px), 1px), (min-width: 810px) and (max-width: 1279.98px) max(min(min(100vw, 1600px) - 48px, 720px), 1px), (max-width: 809.98px) max(min(min(100vw, 1600px) - 48px, 720px), 1px)"
+                                sizes="(min-width: 1282px) max(min(min(100vw, 1920px) - 48px, 1080px), 1px), (min-width: 1280px) and (max-width: 1281.98px) max(min(min(100vw, 1920px) - 48px, 1080px), 1px), (min-width: 810px) and (max-width: 1279.98px) max(min(min(100vw, 1920px) - 48px, 720px), 1px), (max-width: 809.98px) max(min(min(100vw, 1920px) - 48px, 720px), 1px)"
                                 srcset="https://framerusercontent.com/images/iu0zzMahNogwrphBmk8hUrLDkOc.png?scale-down-to=512&amp;width=2500&amp;height=1406 512w,https://framerusercontent.com/images/iu0zzMahNogwrphBmk8hUrLDkOc.png?scale-down-to=1024&amp;width=2500&amp;height=1406 1024w,https://framerusercontent.com/images/iu0zzMahNogwrphBmk8hUrLDkOc.png?scale-down-to=2048&amp;width=2500&amp;height=1406 2048w,https://framerusercontent.com/images/iu0zzMahNogwrphBmk8hUrLDkOc.png?width=2500&amp;height=1406 2500w"
                                 src="https://framerusercontent.com/images/iu0zzMahNogwrphBmk8hUrLDkOc.png?width=2500&amp;height=1406"
                                 alt
@@ -11528,7 +11501,7 @@
                               style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                               data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy"
                                 width="2500" height="1406"
-                                sizes="(min-width: 1282px) max(min(min(100vw, 1600px) - 48px, 1080px), 1px), (min-width: 1280px) and (max-width: 1281.98px) max(min(min(100vw, 1600px) - 48px, 1080px), 1px), (min-width: 810px) and (max-width: 1279.98px) max(min(min(100vw, 1600px) - 48px, 720px), 1px), (max-width: 809.98px) max(min(min(100vw, 1600px) - 48px, 720px), 1px)"
+                                sizes="(min-width: 1282px) max(min(min(100vw, 1920px) - 48px, 1080px), 1px), (min-width: 1280px) and (max-width: 1281.98px) max(min(min(100vw, 1920px) - 48px, 1080px), 1px), (min-width: 810px) and (max-width: 1279.98px) max(min(min(100vw, 1920px) - 48px, 720px), 1px), (max-width: 809.98px) max(min(min(100vw, 1920px) - 48px, 720px), 1px)"
                                 srcset="https://framerusercontent.com/images/9FsQhhdBYmQudIIxefHd6H6NZXE.png?scale-down-to=512&amp;width=2500&amp;height=1406 512w,https://framerusercontent.com/images/9FsQhhdBYmQudIIxefHd6H6NZXE.png?scale-down-to=1024&amp;width=2500&amp;height=1406 1024w,https://framerusercontent.com/images/9FsQhhdBYmQudIIxefHd6H6NZXE.png?scale-down-to=2048&amp;width=2500&amp;height=1406 2048w,https://framerusercontent.com/images/9FsQhhdBYmQudIIxefHd6H6NZXE.png?width=2500&amp;height=1406 2500w"
                                 src="https://framerusercontent.com/images/9FsQhhdBYmQudIIxefHd6H6NZXE.png?width=2500&amp;height=1406"
                                 alt
@@ -11540,7 +11513,7 @@
                               style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                               data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy"
                                 width="2500" height="1406"
-                                sizes="(min-width: 1282px) max(min(min(100vw, 1600px) - 48px, 1080px), 1px), (min-width: 1280px) and (max-width: 1281.98px) max(min(min(100vw, 1600px) - 48px, 1080px), 1px), (min-width: 810px) and (max-width: 1279.98px) max(min(min(100vw, 1600px) - 48px, 720px), 1px), (max-width: 809.98px) max(min(min(100vw, 1600px) - 48px, 720px), 1px)"
+                                sizes="(min-width: 1282px) max(min(min(100vw, 1920px) - 48px, 1080px), 1px), (min-width: 1280px) and (max-width: 1281.98px) max(min(min(100vw, 1920px) - 48px, 1080px), 1px), (min-width: 810px) and (max-width: 1279.98px) max(min(min(100vw, 1920px) - 48px, 720px), 1px), (max-width: 809.98px) max(min(min(100vw, 1920px) - 48px, 720px), 1px)"
                                 srcset="https://framerusercontent.com/images/f5PffnpSaNMLiFG4T7eUeD70QeA.png?scale-down-to=512&amp;width=2500&amp;height=1406 512w,https://framerusercontent.com/images/f5PffnpSaNMLiFG4T7eUeD70QeA.png?scale-down-to=1024&amp;width=2500&amp;height=1406 1024w,https://framerusercontent.com/images/f5PffnpSaNMLiFG4T7eUeD70QeA.png?scale-down-to=2048&amp;width=2500&amp;height=1406 2048w,https://framerusercontent.com/images/f5PffnpSaNMLiFG4T7eUeD70QeA.png?width=2500&amp;height=1406 2500w"
                                 src="https://framerusercontent.com/images/f5PffnpSaNMLiFG4T7eUeD70QeA.png?width=2500&amp;height=1406"
                                 alt
@@ -11552,7 +11525,7 @@
                               style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                               data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy"
                                 width="2500" height="1406"
-                                sizes="(min-width: 1282px) calc(max(min(min(100vw, 1600px) - 48px, 1080px), 1px) + 14px), (min-width: 1280px) and (max-width: 1281.98px) calc(max(min(min(100vw, 1600px) - 48px, 1080px), 1px) + 14px), (min-width: 810px) and (max-width: 1279.98px) calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 14px), (max-width: 809.98px) calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 14px)"
+                                sizes="(min-width: 1282px) calc(max(min(min(100vw, 1920px) - 48px, 1080px), 1px) + 14px), (min-width: 1280px) and (max-width: 1281.98px) calc(max(min(min(100vw, 1920px) - 48px, 1080px), 1px) + 14px), (min-width: 810px) and (max-width: 1279.98px) calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 14px), (max-width: 809.98px) calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 14px)"
                                 srcset="https://framerusercontent.com/images/Skxab0j6ODsJUhLSw7ug47SMg.png?scale-down-to=512&amp;width=2500&amp;height=1406 512w,https://framerusercontent.com/images/Skxab0j6ODsJUhLSw7ug47SMg.png?scale-down-to=1024&amp;width=2500&amp;height=1406 1024w,https://framerusercontent.com/images/Skxab0j6ODsJUhLSw7ug47SMg.png?scale-down-to=2048&amp;width=2500&amp;height=1406 2048w,https://framerusercontent.com/images/Skxab0j6ODsJUhLSw7ug47SMg.png?width=2500&amp;height=1406 2500w"
                                 src="https://framerusercontent.com/images/Skxab0j6ODsJUhLSw7ug47SMg.png?width=2500&amp;height=1406"
                                 alt
@@ -11605,7 +11578,7 @@
           <div class="framer-jwv5bm" data-framer-name="Clip Container">
             <div style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
               data-framer-background-image-wrapper="true"><img decoding="async" width="2918" height="1002"
-                sizes="(min-width: 1282px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 1280px) and (max-width: 1281.98px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 810px) and (max-width: 1279.98px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 720px) - 24px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 720px) - 24px) / 2, 1px) + 1409px)), (max-width: 809.98px) max(calc(min(100vw, 1600px) + 304px), calc(min(100vw, 1600px) - 2px), calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 1179px), calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 1409px))"
+                sizes="(min-width: 1282px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 1280px) and (max-width: 1281.98px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 810px) and (max-width: 1279.98px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 720px) - 24px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 720px) - 24px) / 2, 1px) + 1409px)), (max-width: 809.98px) max(calc(min(100vw, 1920px) + 304px), calc(min(100vw, 1920px) - 2px), calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 1179px), calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 1409px))"
                 srcset="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=512&amp;width=2918&amp;height=1002 512w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=1024&amp;width=2918&amp;height=1002 1024w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=2048&amp;width=2918&amp;height=1002 2048w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002 2918w"
                 src="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002" alt
                 style="display:block;width:100%;height:100%;border-radius:inherit;corner-shape:inherit;object-position:center;object-fit:cover">
@@ -12515,7 +12488,7 @@
         <section as="section" class="framer-fdt3dq" data-border="true" data-framer-name="about" id="about">
           <div style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
             data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy" width="1080" height="2340"
-              sizes="(min-width: 1282px) min(100vw, 1600px), (min-width: 1280px) and (max-width: 1281.98px) min(100vw, 1600px), (min-width: 810px) and (max-width: 1279.98px) min(100vw, 1600px), (max-width: 809.98px) min(100vw, 1600px)"
+              sizes="(min-width: 1282px) min(100vw, 1920px), (min-width: 1280px) and (max-width: 1281.98px) min(100vw, 1920px), (min-width: 810px) and (max-width: 1279.98px) min(100vw, 1920px), (max-width: 809.98px) min(100vw, 1920px)"
               srcset="https://framerusercontent.com/images/Yf4l5DC6ozUatjr3Hn8eXadZJc.jpg?scale-down-to=2048&amp;width=1080&amp;height=2340 945w,https://framerusercontent.com/images/Yf4l5DC6ozUatjr3Hn8eXadZJc.jpg?width=1080&amp;height=2340 1080w"
               src="https://framerusercontent.com/images/Yf4l5DC6ozUatjr3Hn8eXadZJc.jpg?width=1080&amp;height=2340" alt
               style="display:block;width:100%;height:100%;border-radius:inherit;corner-shape:inherit;object-position:center;object-fit:cover">
@@ -12617,7 +12590,7 @@
                             style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                             data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy"
                               width="1596" height="1692"
-                              sizes="(min-width: 1282px) max((max(min(min(100vw, 1600px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 1280px) and (max-width: 1281.98px) max((max(min(min(100vw, 1600px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 810px) and (max-width: 1279.98px) max((max(min(min(100vw, 1600px) - 80px, 720px), 1px) - 16px) / 2, 1px), (max-width: 809.98px) max(max(min(min(100vw, 1600px) - 48px, 1080px), 1px) - 24px, 1px)"
+                              sizes="(min-width: 1282px) max((max(min(min(100vw, 1920px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 1280px) and (max-width: 1281.98px) max((max(min(min(100vw, 1920px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 810px) and (max-width: 1279.98px) max((max(min(min(100vw, 1920px) - 80px, 720px), 1px) - 16px) / 2, 1px), (max-width: 809.98px) max(max(min(min(100vw, 1920px) - 48px, 1080px), 1px) - 24px, 1px)"
                               srcset="https://framerusercontent.com/images/bVsKsDb9jxpeBEDuih6PUhvrc.png?scale-down-to=1024&amp;lossless=1&amp;width=1596&amp;height=1692 965w,https://framerusercontent.com/images/bVsKsDb9jxpeBEDuih6PUhvrc.png?lossless=1&amp;width=1596&amp;height=1692 1596w"
                               src="https://framerusercontent.com/images/bVsKsDb9jxpeBEDuih6PUhvrc.png?lossless=1&amp;width=1596&amp;height=1692"
                               alt="Feature section showing connected knowledge sources (Docs, CRM, Help Center) with a chat UI answering a query about a client renewal."
@@ -12632,7 +12605,7 @@
                             style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                             data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy"
                               width="1596" height="1692"
-                              sizes="(min-width: 1282px) max((max(min(min(100vw, 1600px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 1280px) and (max-width: 1281.98px) max((max(min(min(100vw, 1600px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 810px) and (max-width: 1279.98px) max((max(min(min(100vw, 1600px) - 80px, 720px), 1px) - 16px) / 2, 1px), (max-width: 809.98px) max(max(min(min(100vw, 1600px) - 48px, 1080px), 1px) - 24px, 1px)"
+                              sizes="(min-width: 1282px) max((max(min(min(100vw, 1920px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 1280px) and (max-width: 1281.98px) max((max(min(min(100vw, 1920px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 810px) and (max-width: 1279.98px) max((max(min(min(100vw, 1920px) - 80px, 720px), 1px) - 16px) / 2, 1px), (max-width: 809.98px) max(max(min(min(100vw, 1920px) - 48px, 1080px), 1px) - 24px, 1px)"
                               srcset="https://framerusercontent.com/images/bVsKsDb9jxpeBEDuih6PUhvrc.png?scale-down-to=1024&amp;lossless=1&amp;width=1596&amp;height=1692 965w,https://framerusercontent.com/images/bVsKsDb9jxpeBEDuih6PUhvrc.png?lossless=1&amp;width=1596&amp;height=1692 1596w"
                               src="https://framerusercontent.com/images/bVsKsDb9jxpeBEDuih6PUhvrc.png?lossless=1&amp;width=1596&amp;height=1692"
                               alt="Feature section showing connected knowledge sources (Docs, CRM, Help Center) with a chat UI answering a query about a client renewal."
@@ -12665,7 +12638,7 @@
                             style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                             data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy"
                               width="1596" height="1692"
-                              sizes="(min-width: 1282px) max((max(min(min(100vw, 1600px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 1280px) and (max-width: 1281.98px) max((max(min(min(100vw, 1600px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 810px) and (max-width: 1279.98px) max((max(min(min(100vw, 1600px) - 80px, 720px), 1px) - 16px) / 2, 1px), (max-width: 809.98px) max(max(min(min(100vw, 1600px) - 48px, 1080px), 1px) - 16px, 1px)"
+                              sizes="(min-width: 1282px) max((max(min(min(100vw, 1920px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 1280px) and (max-width: 1281.98px) max((max(min(min(100vw, 1920px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 810px) and (max-width: 1279.98px) max((max(min(min(100vw, 1920px) - 80px, 720px), 1px) - 16px) / 2, 1px), (max-width: 809.98px) max(max(min(min(100vw, 1920px) - 48px, 1080px), 1px) - 16px, 1px)"
                               srcset="https://framerusercontent.com/images/A3mUIneluXycO1cYGU7vyQlWAbA.png?scale-down-to=1024&amp;width=1596&amp;height=1692 965w,https://framerusercontent.com/images/A3mUIneluXycO1cYGU7vyQlWAbA.png?width=1596&amp;height=1692 1596w"
                               src="https://framerusercontent.com/images/A3mUIneluXycO1cYGU7vyQlWAbA.png?width=1596&amp;height=1692"
                               alt="Feature section with a ticket creation modal (assignee, priority, summary fields) illustrating prompt-to-action workflows."
@@ -12680,7 +12653,7 @@
                             style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                             data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy"
                               width="1596" height="1692"
-                              sizes="(min-width: 1282px) max((max(min(min(100vw, 1600px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 1280px) and (max-width: 1281.98px) max((max(min(min(100vw, 1600px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 810px) and (max-width: 1279.98px) max((max(min(min(100vw, 1600px) - 80px, 720px), 1px) - 16px) / 2, 1px), (max-width: 809.98px) max(max(min(min(100vw, 1600px) - 48px, 1080px), 1px) - 16px, 1px)"
+                              sizes="(min-width: 1282px) max((max(min(min(100vw, 1920px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 1280px) and (max-width: 1281.98px) max((max(min(min(100vw, 1920px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 810px) and (max-width: 1279.98px) max((max(min(min(100vw, 1920px) - 80px, 720px), 1px) - 16px) / 2, 1px), (max-width: 809.98px) max(max(min(min(100vw, 1920px) - 48px, 1080px), 1px) - 16px, 1px)"
                               srcset="https://framerusercontent.com/images/A3mUIneluXycO1cYGU7vyQlWAbA.png?scale-down-to=1024&amp;width=1596&amp;height=1692 965w,https://framerusercontent.com/images/A3mUIneluXycO1cYGU7vyQlWAbA.png?width=1596&amp;height=1692 1596w"
                               src="https://framerusercontent.com/images/A3mUIneluXycO1cYGU7vyQlWAbA.png?width=1596&amp;height=1692"
                               alt="Feature section with a ticket creation modal (assignee, priority, summary fields) illustrating prompt-to-action workflows."
@@ -12812,7 +12785,7 @@
                             style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                             data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy"
                               width="1596" height="1692"
-                              sizes="(min-width: 1282px) max((max(min(min(100vw, 1600px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 1280px) and (max-width: 1281.98px) max((max(min(min(100vw, 1600px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 810px) and (max-width: 1279.98px) max((max(min(min(100vw, 1600px) - 80px, 720px), 1px) - 16px) / 2, 1px), (max-width: 809.98px) max(max(min(min(100vw, 1600px) - 48px, 1080px), 1px) - 16px, 1px)"
+                              sizes="(min-width: 1282px) max((max(min(min(100vw, 1920px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 1280px) and (max-width: 1281.98px) max((max(min(min(100vw, 1920px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 810px) and (max-width: 1279.98px) max((max(min(min(100vw, 1920px) - 80px, 720px), 1px) - 16px) / 2, 1px), (max-width: 809.98px) max(max(min(min(100vw, 1920px) - 48px, 1080px), 1px) - 16px, 1px)"
                               srcset="https://framerusercontent.com/images/Y1BzDuPjVJwLg9ZqzUibtm8JyrU.png?scale-down-to=1024&amp;width=1596&amp;height=1692 965w,https://framerusercontent.com/images/Y1BzDuPjVJwLg9ZqzUibtm8JyrU.png?width=1596&amp;height=1692 1596w"
                               src="https://framerusercontent.com/images/Y1BzDuPjVJwLg9ZqzUibtm8JyrU.png?width=1596&amp;height=1692"
                               alt="Feature section displaying a trends dashboard with billing and follow-up percentages and weekly insight bullets."
@@ -12827,7 +12800,7 @@
                             style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                             data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy"
                               width="1596" height="1692"
-                              sizes="(min-width: 1282px) max((max(min(min(100vw, 1600px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 1280px) and (max-width: 1281.98px) max((max(min(min(100vw, 1600px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 810px) and (max-width: 1279.98px) max((max(min(min(100vw, 1600px) - 80px, 720px), 1px) - 16px) / 2, 1px), (max-width: 809.98px) max(max(min(min(100vw, 1600px) - 48px, 1080px), 1px) - 16px, 1px)"
+                              sizes="(min-width: 1282px) max((max(min(min(100vw, 1920px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 1280px) and (max-width: 1281.98px) max((max(min(min(100vw, 1920px) - 80px, 1080px), 1px) - 16px) / 2, 1px), (min-width: 810px) and (max-width: 1279.98px) max((max(min(min(100vw, 1920px) - 80px, 720px), 1px) - 16px) / 2, 1px), (max-width: 809.98px) max(max(min(min(100vw, 1920px) - 48px, 1080px), 1px) - 16px, 1px)"
                               srcset="https://framerusercontent.com/images/Y1BzDuPjVJwLg9ZqzUibtm8JyrU.png?scale-down-to=1024&amp;width=1596&amp;height=1692 965w,https://framerusercontent.com/images/Y1BzDuPjVJwLg9ZqzUibtm8JyrU.png?width=1596&amp;height=1692 1596w"
                               src="https://framerusercontent.com/images/Y1BzDuPjVJwLg9ZqzUibtm8JyrU.png?width=1596&amp;height=1692"
                               alt="Feature section displaying a trends dashboard with billing and follow-up percentages and weekly insight bullets."
@@ -12846,7 +12819,7 @@
         <section as="section" class="framer-1d79qtp" data-border="true" data-framer-name="integrations" id="mission">
           <div style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
             data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy" width="1080" height="1357"
-              sizes="(min-width: 1282px) min(100vw, 1600px), (min-width: 1280px) and (max-width: 1281.98px) min(100vw, 1600px), (min-width: 810px) and (max-width: 1279.98px) min(100vw, 1600px), (max-width: 809.98px) min(100vw, 1600px)"
+              sizes="(min-width: 1282px) min(100vw, 1920px), (min-width: 1280px) and (max-width: 1281.98px) min(100vw, 1920px), (min-width: 810px) and (max-width: 1279.98px) min(100vw, 1920px), (max-width: 809.98px) min(100vw, 1920px)"
               srcset="https://framerusercontent.com/images/GNBDff9gaNahuqafAvBGiPM4l7k.jpg?scale-down-to=1024&amp;width=1080&amp;height=1357 814w,https://framerusercontent.com/images/GNBDff9gaNahuqafAvBGiPM4l7k.jpg?width=1080&amp;height=1357 1080w"
               src="https://framerusercontent.com/images/GNBDff9gaNahuqafAvBGiPM4l7k.jpg?width=1080&amp;height=1357" alt
               style="display:block;width:100%;height:100%;border-radius:inherit;corner-shape:inherit;object-position:center;object-fit:cover">
@@ -14458,7 +14431,7 @@
         <section as="section" class="framer-1t3akie" data-border="true" data-framer-name="results">
           <div style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
             data-framer-background-image-wrapper="true"><img decoding="async" width="1200" height="896"
-              sizes="(min-width: 1282px) min(100vw, 1600px), (min-width: 1280px) and (max-width: 1281.98px) min(100vw, 1600px), (min-width: 810px) and (max-width: 1279.98px) min(100vw, 1600px), (max-width: 809.98px) min(100vw, 1600px)"
+              sizes="(min-width: 1282px) min(100vw, 1920px), (min-width: 1280px) and (max-width: 1281.98px) min(100vw, 1920px), (min-width: 810px) and (max-width: 1279.98px) min(100vw, 1920px), (max-width: 809.98px) min(100vw, 1920px)"
               srcset="https://framerusercontent.com/images/zLyWMsc9A4AuqRuuuYHEjniatT4.png?scale-down-to=512&amp;width=1200&amp;height=896 512w,https://framerusercontent.com/images/zLyWMsc9A4AuqRuuuYHEjniatT4.png?scale-down-to=1024&amp;width=1200&amp;height=896 1024w,https://framerusercontent.com/images/zLyWMsc9A4AuqRuuuYHEjniatT4.png?width=1200&amp;height=896 1200w"
               src="https://framerusercontent.com/images/zLyWMsc9A4AuqRuuuYHEjniatT4.png?width=1200&amp;height=896" alt
               style="display:block;width:100%;height:100%;border-radius:inherit;corner-shape:inherit;object-position:center;object-fit:cover">
@@ -14567,7 +14540,7 @@
                       <div
                         style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                         data-framer-background-image-wrapper="true"><img decoding="async" width="2918" height="1002"
-                          sizes="(min-width: 1282px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 1280px) and (max-width: 1281.98px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 810px) and (max-width: 1279.98px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 720px) - 24px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 720px) - 24px) / 2, 1px) + 1409px)), (max-width: 809.98px) max(calc(min(100vw, 1600px) + 304px), calc(min(100vw, 1600px) - 2px), calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 1179px), calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 1409px))"
+                          sizes="(min-width: 1282px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 1280px) and (max-width: 1281.98px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 810px) and (max-width: 1279.98px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 720px) - 24px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 720px) - 24px) / 2, 1px) + 1409px)), (max-width: 809.98px) max(calc(min(100vw, 1920px) + 304px), calc(min(100vw, 1920px) - 2px), calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 1179px), calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 1409px))"
                           srcset="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=512&amp;width=2918&amp;height=1002 512w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=1024&amp;width=2918&amp;height=1002 1024w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=2048&amp;width=2918&amp;height=1002 2048w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002 2918w"
                           src="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002"
                           alt
@@ -14583,7 +14556,7 @@
                       <div
                         style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                         data-framer-background-image-wrapper="true"><img decoding="async" width="2918" height="1002"
-                          sizes="(min-width: 1282px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 1280px) and (max-width: 1281.98px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 810px) and (max-width: 1279.98px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 720px) - 24px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 720px) - 24px) / 2, 1px) + 1409px)), (max-width: 809.98px) max(calc(min(100vw, 1600px) + 304px), calc(min(100vw, 1600px) - 2px), calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 1179px), calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 1409px))"
+                          sizes="(min-width: 1282px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 1280px) and (max-width: 1281.98px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 810px) and (max-width: 1279.98px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 720px) - 24px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 720px) - 24px) / 2, 1px) + 1409px)), (max-width: 809.98px) max(calc(min(100vw, 1920px) + 304px), calc(min(100vw, 1920px) - 2px), calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 1179px), calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 1409px))"
                           srcset="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=512&amp;width=2918&amp;height=1002 512w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=1024&amp;width=2918&amp;height=1002 1024w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=2048&amp;width=2918&amp;height=1002 2048w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002 2918w"
                           src="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002"
                           alt
@@ -14596,7 +14569,7 @@
                       <div
                         style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                         data-framer-background-image-wrapper="true"><img decoding="async" width="2918" height="1002"
-                          sizes="(min-width: 1282px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 1280px) and (max-width: 1281.98px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 810px) and (max-width: 1279.98px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 720px) - 24px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 720px) - 24px) / 2, 1px) + 1409px)), (max-width: 809.98px) max(calc(min(100vw, 1600px) + 304px), calc(min(100vw, 1600px) - 2px), calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 1179px), calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 1409px))"
+                          sizes="(min-width: 1282px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 1280px) and (max-width: 1281.98px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 810px) and (max-width: 1279.98px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 720px) - 24px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 720px) - 24px) / 2, 1px) + 1409px)), (max-width: 809.98px) max(calc(min(100vw, 1920px) + 304px), calc(min(100vw, 1920px) - 2px), calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 1179px), calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 1409px))"
                           srcset="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=512&amp;width=2918&amp;height=1002 512w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=1024&amp;width=2918&amp;height=1002 1024w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=2048&amp;width=2918&amp;height=1002 2048w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002 2918w"
                           src="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002"
                           alt
@@ -14612,7 +14585,7 @@
                       <div
                         style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                         data-framer-background-image-wrapper="true"><img decoding="async" width="2918" height="1002"
-                          sizes="(min-width: 1282px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 1280px) and (max-width: 1281.98px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 810px) and (max-width: 1279.98px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 720px) - 24px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 720px) - 24px) / 2, 1px) + 1409px)), (max-width: 809.98px) max(calc(min(100vw, 1600px) + 304px), calc(min(100vw, 1600px) - 2px), calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 1179px), calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 1409px))"
+                          sizes="(min-width: 1282px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 1280px) and (max-width: 1281.98px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 810px) and (max-width: 1279.98px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 720px) - 24px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 720px) - 24px) / 2, 1px) + 1409px)), (max-width: 809.98px) max(calc(min(100vw, 1920px) + 304px), calc(min(100vw, 1920px) - 2px), calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 1179px), calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 1409px))"
                           srcset="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=512&amp;width=2918&amp;height=1002 512w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=1024&amp;width=2918&amp;height=1002 1024w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=2048&amp;width=2918&amp;height=1002 2048w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002 2918w"
                           src="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002"
                           alt
@@ -14630,7 +14603,7 @@
                         <div
                           style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                           data-framer-background-image-wrapper="true"><img decoding="async" width="2918" height="1002"
-                            sizes="(min-width: 1282px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 1280px) and (max-width: 1281.98px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 810px) and (max-width: 1279.98px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 720px) - 24px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 720px) - 24px) / 2, 1px) + 1409px)), (max-width: 809.98px) max(calc(min(100vw, 1600px) + 304px), calc(min(100vw, 1600px) - 2px), calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 1179px), calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 1409px))"
+                            sizes="(min-width: 1282px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 1280px) and (max-width: 1281.98px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 810px) and (max-width: 1279.98px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 720px) - 24px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 720px) - 24px) / 2, 1px) + 1409px)), (max-width: 809.98px) max(calc(min(100vw, 1920px) + 304px), calc(min(100vw, 1920px) - 2px), calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 1179px), calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 1409px))"
                             srcset="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=512&amp;width=2918&amp;height=1002 512w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=1024&amp;width=2918&amp;height=1002 1024w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=2048&amp;width=2918&amp;height=1002 2048w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002 2918w"
                             src="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002"
                             alt
@@ -14646,7 +14619,7 @@
                         <div
                           style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                           data-framer-background-image-wrapper="true"><img decoding="async" width="2918" height="1002"
-                            sizes="(min-width: 1282px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 1280px) and (max-width: 1281.98px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 810px) and (max-width: 1279.98px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 720px) - 24px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 720px) - 24px) / 2, 1px) + 1409px)), (max-width: 809.98px) max(calc(min(100vw, 1600px) + 304px), calc(min(100vw, 1600px) - 2px), calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 1179px), calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 1409px))"
+                            sizes="(min-width: 1282px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 1280px) and (max-width: 1281.98px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 810px) and (max-width: 1279.98px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 720px) - 24px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 720px) - 24px) / 2, 1px) + 1409px)), (max-width: 809.98px) max(calc(min(100vw, 1920px) + 304px), calc(min(100vw, 1920px) - 2px), calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 1179px), calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 1409px))"
                             srcset="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=512&amp;width=2918&amp;height=1002 512w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=1024&amp;width=2918&amp;height=1002 1024w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=2048&amp;width=2918&amp;height=1002 2048w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002 2918w"
                             src="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002"
                             alt
@@ -14659,7 +14632,7 @@
                         <div
                           style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                           data-framer-background-image-wrapper="true"><img decoding="async" width="2918" height="1002"
-                            sizes="(min-width: 1282px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 1280px) and (max-width: 1281.98px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 810px) and (max-width: 1279.98px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 720px) - 24px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 720px) - 24px) / 2, 1px) + 1409px)), (max-width: 809.98px) max(calc(min(100vw, 1600px) + 304px), calc(min(100vw, 1600px) - 2px), calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 1179px), calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 1409px))"
+                            sizes="(min-width: 1282px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 1280px) and (max-width: 1281.98px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 810px) and (max-width: 1279.98px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 720px) - 24px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 720px) - 24px) / 2, 1px) + 1409px)), (max-width: 809.98px) max(calc(min(100vw, 1920px) + 304px), calc(min(100vw, 1920px) - 2px), calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 1179px), calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 1409px))"
                             srcset="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=512&amp;width=2918&amp;height=1002 512w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=1024&amp;width=2918&amp;height=1002 1024w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=2048&amp;width=2918&amp;height=1002 2048w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002 2918w"
                             src="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002"
                             alt
@@ -14675,7 +14648,7 @@
                         <div
                           style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
                           data-framer-background-image-wrapper="true"><img decoding="async" width="2918" height="1002"
-                            sizes="(min-width: 1282px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 1280px) and (max-width: 1281.98px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 810px) and (max-width: 1279.98px) max(calc(min(100vw, 1600px) + 264px), calc(min(100vw, 1600px) - 2px), calc(max((min(min(100vw, 1600px) - 48px, 720px) - 24px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1600px) - 48px, 720px) - 24px) / 2, 1px) + 1409px)), (max-width: 809.98px) max(calc(min(100vw, 1600px) + 304px), calc(min(100vw, 1600px) - 2px), calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 1179px), calc(max(min(min(100vw, 1600px) - 48px, 720px), 1px) + 1409px))"
+                            sizes="(min-width: 1282px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 1280px) and (max-width: 1281.98px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 1080px) - 36px) / 2, 1px) + 1409px)), (min-width: 810px) and (max-width: 1279.98px) max(calc(min(100vw, 1920px) + 264px), calc(min(100vw, 1920px) - 2px), calc(max((min(min(100vw, 1920px) - 48px, 720px) - 24px) / 2, 1px) + 1179px), calc(max((min(min(100vw, 1920px) - 48px, 720px) - 24px) / 2, 1px) + 1409px)), (max-width: 809.98px) max(calc(min(100vw, 1920px) + 304px), calc(min(100vw, 1920px) - 2px), calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 1179px), calc(max(min(min(100vw, 1920px) - 48px, 720px), 1px) + 1409px))"
                             srcset="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=512&amp;width=2918&amp;height=1002 512w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=1024&amp;width=2918&amp;height=1002 1024w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=2048&amp;width=2918&amp;height=1002 2048w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002 2918w"
                             src="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002"
                             alt
@@ -16905,7 +16878,7 @@
         <section as="section" class="framer-1hob6cd" data-border="true" data-framer-name="faq">
           <div style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
             data-framer-background-image-wrapper="true"><img decoding="async" width="1200" height="896"
-              sizes="(min-width: 1282px) min(100vw, 1600px), (min-width: 1280px) and (max-width: 1281.98px) min(100vw, 1600px), (min-width: 810px) and (max-width: 1279.98px) min(100vw, 1600px), (max-width: 809.98px) min(100vw, 1600px)"
+              sizes="(min-width: 1282px) min(100vw, 1920px), (min-width: 1280px) and (max-width: 1281.98px) min(100vw, 1920px), (min-width: 810px) and (max-width: 1279.98px) min(100vw, 1920px), (max-width: 809.98px) min(100vw, 1920px)"
               srcset="https://framerusercontent.com/images/zLyWMsc9A4AuqRuuuYHEjniatT4.png?scale-down-to=512&amp;width=1200&amp;height=896 512w,https://framerusercontent.com/images/zLyWMsc9A4AuqRuuuYHEjniatT4.png?scale-down-to=1024&amp;width=1200&amp;height=896 1024w,https://framerusercontent.com/images/zLyWMsc9A4AuqRuuuYHEjniatT4.png?width=1200&amp;height=896 1200w"
               src="https://framerusercontent.com/images/zLyWMsc9A4AuqRuuuYHEjniatT4.png?width=1200&amp;height=896" alt
               style="display:block;width:100%;height:100%;border-radius:inherit;corner-shape:inherit;object-position:center;object-fit:cover">
@@ -18511,7 +18484,7 @@
           style="will-change:transform;opacity:1;transform:translateY(64px)">
           <div style="position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0"
             data-framer-background-image-wrapper="true"><img decoding="async" loading="lazy" width="2918" height="1002"
-              sizes="(min-width: 1280px) min(100vw, 1600px), (min-width: 810px) and (max-width: 1279.98px) min(100vw, 1600px), (max-width: 809.98px) min(100vw, 1600px)"
+              sizes="(min-width: 1280px) min(100vw, 1920px), (min-width: 810px) and (max-width: 1279.98px) min(100vw, 1920px), (max-width: 809.98px) min(100vw, 1920px)"
               srcset="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=512&amp;width=2918&amp;height=1002 512w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=1024&amp;width=2918&amp;height=1002 1024w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?scale-down-to=2048&amp;width=2918&amp;height=1002 2048w,https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002 2918w"
               src="https://framerusercontent.com/images/Y8qrraQ3hb3B80awcymzTRP3fs.png?width=2918&amp;height=1002"
               alt="Transparent image of sand dunes"
@@ -19233,7 +19206,7 @@
 (function(){
   var desiredTitle = 'RocketShift — AI-Powered Enterprise Data Migration Platform';
   function lockHead(){
-    if (document.title !== desiredTitle) document.title = desiredTitle;
+    if (document.title !== desiredTitle) document.title = desiredTitle; var eb = document.querySelectorAll("#__framer-editorbar, #__framer-badge-container, .framer-1px5wmp-container"); for (var ebi = 0; ebi < eb.length; ebi++) eb[ebi].remove();
     var icons = document.querySelectorAll('link[rel="icon"], link[rel="apple-touch-icon"]');
     for (var i = 0; i < icons.length; i++) {
       if (icons[i].getAttribute('href') !== '/assets/favicon.svg') {
