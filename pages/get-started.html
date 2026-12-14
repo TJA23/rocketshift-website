@@ -9,9 +9,6 @@
     <link rel="canonical" href="https://rocketshift.com/get-started" data-framer-generated-canonical><meta property="og:url" content="https://rocketshift.com/get-started"><meta name="description" content="Dark-themed Framer template for AI agent and SaaS products. Includes CMS for blog, changelog, and team pages. Features scroll animations, FAQ accordion, testimonial marquee, and integration showcase. Fully responsive and ready to ship.">
     <meta name="framer-search-index" content="https://framerusercontent.com/sites/2f9r2TE8imrnIDXePzeSaS/searchIndex-xCJgtczPsgQY.json">
     <meta name="framer-search-index-fallback" content="https://framerusercontent.com/sites/2f9r2TE8imrnIDXePzeSaS/searchIndex-LQ3jmfgi7ozP.json">
-    <link href="https://framerusercontent.com/images/6FW60yx6FYShO5SeUEyoLpfDgk.png" rel="icon" media="(prefers-color-scheme: light)">
-    <link href="https://framerusercontent.com/images/uSF2K70X9Jv0xUmUa7gbbZSa0.png" rel="icon" media="(prefers-color-scheme: dark)">
-    <link rel="apple-touch-icon" href="https://framerusercontent.com/images/5lC7y1VzHU7fTophN3AaFDc34.png">
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Book a Demo — RocketShift">
@@ -171,7 +168,7 @@
     
     <!-- End of headEnd -->
 	
-<style>#__framer-badge-container,.framer-1px5wmp-container{display:none!important}</style></head>
+<style>#__framer-badge-container,.framer-1px5wmp-container{display:none!important}</style><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><link rel="apple-touch-icon" href="/assets/favicon.svg"></head>
 <body>
 	<script async src="https://events.framer.com/script?v=2" data-fid="fa0b9164cbb40c533724b9d851e246b33cc4e69eb81683c3488a56ac60e3dc1a" data-no-nt></script>
 	<!-- Start of bodyStart -->
@@ -251,6 +248,22 @@
   }
   apply();
   new MutationObserver(apply).observe(document.body, { childList: true, subtree: true, characterData: true });
+})();
+</script><script id="rs-head-guard">
+(function(){
+  var desiredTitle = 'Book a Demo — RocketShift';
+  function lockHead(){
+    if (document.title !== desiredTitle) document.title = desiredTitle;
+    var icons = document.querySelectorAll('link[rel="icon"], link[rel="apple-touch-icon"]');
+    for (var i = 0; i < icons.length; i++) {
+      if (icons[i].getAttribute('href') !== '/assets/favicon.svg') {
+        icons[i].setAttribute('href', '/assets/favicon.svg');
+      }
+    }
+  }
+  lockHead();
+  new MutationObserver(lockHead).observe(document.head, { childList: true, subtree: true, characterData: true });
+  setInterval(lockHead, 500);
 })();
 </script></body>
 </html>

@@ -15,11 +15,6 @@
     content="https://framerusercontent.com/sites/2f9r2TE8imrnIDXePzeSaS/searchIndex-svhToeddBFar.json">
   <meta name="framer-search-index-fallback"
     content="https://framerusercontent.com/sites/2f9r2TE8imrnIDXePzeSaS/searchIndex-EyZUcXD9xKjO.json">
-  <link href="https://framerusercontent.com/images/6FW60yx6FYShO5SeUEyoLpfDgk.png" rel="icon"
-    media="(prefers-color-scheme: light)">
-  <link href="https://framerusercontent.com/images/uSF2K70X9Jv0xUmUa7gbbZSa0.png" rel="icon"
-    media="(prefers-color-scheme: dark)">
-  <link rel="apple-touch-icon" href="https://framerusercontent.com/images/5lC7y1VzHU7fTophN3AaFDc34.png">
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="RocketShift — AI-Powered Enterprise Data Migration Platform">
@@ -10236,7 +10231,7 @@
       display: none !important
     }
   </style>
-<style>#__framer-badge-container,.framer-1px5wmp-container{display:none!important}</style></head>
+<style>#__framer-badge-container,.framer-1px5wmp-container{display:none!important}</style><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><link rel="apple-touch-icon" href="/assets/favicon.svg"></head>
 
 <body>
   <script async src="https://events.framer.com/script?v=2"
@@ -19225,15 +19220,31 @@
         if (href.indexOf('changelog') !== -1) {
           e.preventDefault();
           e.stopPropagation();
-          window.location.href = '/changelog';
+          window.location.href = (location.protocol === 'file:' ? './pages/changelog.html' : '/changelog');
         } else if (href.indexOf('get-started') !== -1) {
           e.preventDefault();
           e.stopPropagation();
-          window.location.href = '/get-started';
+          window.location.href = (location.protocol === 'file:' ? './pages/get-started.html' : '/get-started');
         }
       }, true);
     })();
   </script>
-</body>
+<script id="rs-head-guard">
+(function(){
+  var desiredTitle = 'RocketShift — AI-Powered Enterprise Data Migration Platform';
+  function lockHead(){
+    if (document.title !== desiredTitle) document.title = desiredTitle;
+    var icons = document.querySelectorAll('link[rel="icon"], link[rel="apple-touch-icon"]');
+    for (var i = 0; i < icons.length; i++) {
+      if (icons[i].getAttribute('href') !== '/assets/favicon.svg') {
+        icons[i].setAttribute('href', '/assets/favicon.svg');
+      }
+    }
+  }
+  lockHead();
+  new MutationObserver(lockHead).observe(document.head, { childList: true, subtree: true, characterData: true });
+  setInterval(lockHead, 500);
+})();
+</script></body>
 
 </html>
