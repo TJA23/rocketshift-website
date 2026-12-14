@@ -3,6 +3,28 @@
 <html lang="en" data-redirect-timezone="1">
 
 <head>
+<script id="rs-block-framer-favicon">
+(function(){
+  var fav = '/assets/favicon.svg';
+  function isFramerIcon(v){
+    return typeof v === 'string' && (v.indexOf('writing-hand-favicon') !== -1 || v.indexOf('sites/icons/') !== -1);
+  }
+  var origSetAttr = Element.prototype.setAttribute;
+  Element.prototype.setAttribute = function(k, v){
+    if (k && k.toLowerCase() === 'href' && isFramerIcon(v)) v = fav;
+    return origSetAttr.call(this, k, v);
+  };
+  var desc = Object.getOwnPropertyDescriptor(HTMLLinkElement.prototype, 'href');
+  if (desc && desc.set) {
+    Object.defineProperty(HTMLLinkElement.prototype, 'href', {
+      configurable: true,
+      enumerable: true,
+      get: desc.get,
+      set: function(v){ return desc.set.call(this, isFramerIcon(v) ? fav : v); }
+    });
+  }
+})();
+</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width">
   <meta name="generator" content="Framer d0f8951">
