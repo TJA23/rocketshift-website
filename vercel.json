@@ -1,0 +1,22 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/changelog", "destination": "/pages/changelog.html" },
+    { "source": "/get-started", "destination": "/pages/get-started.html" },
+    { "source": "/pricing", "destination": "/pages/pricing.html" },
+    { "source": "/privacy-policy", "destination": "/pages/privacy-policy.html" },
+    { "source": "/terms-of-use", "destination": "/pages/terms-of-use.html" },
+    { "source": "/cookie-policy", "destination": "/pages/cookie-policy.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    }
+  ]
+}

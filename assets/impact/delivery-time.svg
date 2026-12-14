@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <radialGradient id="bg1" cx="50%" cy="15%" r="75%">
+      <stop offset="0%" stop-color="#0c1e35"/>
+      <stop offset="100%" stop-color="#020810"/>
+    </radialGradient>
+    <linearGradient id="rsGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg1)"/>
+  <rect x="64" y="56" width="1072" height="563" rx="24" fill="#071220" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <text x="112" y="118" fill="#f59e0b" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="600" letter-spacing="2">01 · DELIVERY TIME</text>
+  <text x="112" y="196" fill="rgba(255,255,255,0.45)" font-family="Inter,system-ui,sans-serif" font-size="58" font-weight="600">Months</text>
+  <text x="334" y="196" fill="#f59e0b" font-family="Inter,system-ui,sans-serif" font-size="56" font-weight="700">→</text>
+  <text x="405" y="196" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="58" font-weight="700">Weeks</text>
+  <text x="112" y="268" fill="rgba(255,255,255,0.55)" font-family="Inter,system-ui,sans-serif" font-size="16" letter-spacing="1.5">TRADITIONAL MIGRATION</text>
+  <text x="910" y="268" fill="rgba(255,255,255,0.45)" font-family="Inter,system-ui,sans-serif" font-size="15" letter-spacing="1.2">MONTHS OF DELIVERY</text>
+  <g font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="rgba(255,255,255,0.65)" text-anchor="middle">
+    <rect x="112" y="288" width="165" height="56" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/><text x="194" y="321">UNDERSTAND</text>
+    <rect x="289" y="288" width="155" height="56" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/><text x="366" y="321">MAP</text>
+    <rect x="456" y="288" width="185" height="56" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/><text x="548" y="321">TRANSLATE</text>
+    <rect x="653" y="288" width="195" height="56" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/><text x="750" y="321">TEST &amp; VALIDATE</text>
+    <rect x="860" y="288" width="120" height="56" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/><text x="920" y="321">RECONCILE</text>
+    <rect x="992" y="288" width="96" height="56" rx="10" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.22)"/><text x="1040" y="321" fill="#fff">CUTOVER</text>
+  </g>
+  <text x="112" y="416" fill="#38bdf8" font-family="Inter,system-ui,sans-serif" font-size="16" font-weight="600" letter-spacing="1.5">WITH ROCKETSHIFT</text>
+  <text x="460" y="416" fill="#f59e0b" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="600" letter-spacing="1.2">WEEKS</text>
+  <rect x="112" y="438" width="308" height="56" rx="10" fill="url(#rsGrad)"/>
+  <text x="266" y="471" fill="#020810" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="1">AGENT EXECUTION + REVIEW</text>
+  <rect x="432" y="438" width="126" height="56" rx="10" fill="#0ea5e9" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="495" y="471" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">CUTOVER</text>
+  <rect x="570" y="438" width="518" height="56" rx="10" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.12)" stroke-dasharray="6 6"/>
+  <text x="829" y="471" fill="rgba(255,255,255,0.45)" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle" letter-spacing="1.5">MONTHS RETURNED</text>
+  <text x="112" y="546" fill="rgba(255,255,255,0.52)" font-family="ui-monospace,Menlo,monospace" font-size="14">Agent execution · expert review · validation built into delivery</text>
+</svg>

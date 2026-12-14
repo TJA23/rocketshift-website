@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <radialGradient id="bg2" cx="30%" cy="20%" r="80%">
+      <stop offset="0%" stop-color="#131b3a"/>
+      <stop offset="100%" stop-color="#020810"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg2)"/>
+  <rect x="64" y="56" width="1072" height="563" rx="24" fill="#071220" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <text x="112" y="118" fill="#818cf8" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="600" letter-spacing="2">02 · DELIVERY COST</text>
+  <text x="112" y="180" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="40" font-weight="700">A fraction of traditional consulting spend.</text>
+  <text x="112" y="256" fill="rgba(255,255,255,0.55)" font-family="Inter,system-ui,sans-serif" font-size="16" letter-spacing="1.5">TRADITIONAL CONSULTING</text>
+  <text x="980" y="256" fill="rgba(255,255,255,0.45)" font-family="Inter,system-ui,sans-serif" font-size="15">× MONTHS</text>
+  <g fill="rgba(255,255,255,0.28)">
+    <circle cx="124" cy="292" r="10"/><circle cx="154" cy="292" r="10"/><circle cx="184" cy="292" r="10"/><circle cx="214" cy="292" r="10"/><circle cx="244" cy="292" r="10"/><circle cx="274" cy="292" r="10"/>
+    <circle cx="304" cy="292" r="10"/><circle cx="334" cy="292" r="10"/><circle cx="364" cy="292" r="10"/><circle cx="394" cy="292" r="10"/><circle cx="424" cy="292" r="10"/><circle cx="454" cy="292" r="10"/>
+  </g>
+  <text x="484" y="297" fill="rgba(255,255,255,0.55)" font-family="ui-monospace,Menlo,monospace" font-size="15">LARGE DELIVERY TEAM</text>
+  <rect x="112" y="322" width="976" height="28" rx="14" fill="rgba(255,255,255,0.14)"/>
+  <text x="112" y="382" fill="rgba(255,255,255,0.45)" font-family="ui-monospace,Menlo,monospace" font-size="14">PEOPLE-HEAVY DELIVERY</text>
+  <text x="112" y="452" fill="#38bdf8" font-family="Inter,system-ui,sans-serif" font-size="16" font-weight="600" letter-spacing="1.5">WITH ROCKETSHIFT</text>
+  <text x="980" y="452" fill="#38bdf8" font-family="Inter,system-ui,sans-serif" font-size="15">× WEEKS</text>
+  <rect x="112" y="472" width="248" height="44" rx="22" fill="#818cf8"/>
+  <text x="236" y="499" fill="#020810" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="700" text-anchor="middle">AGENT EXECUTION</text>
+  <circle cx="386" cy="494" r="10" fill="#38bdf8"/><circle cx="416" cy="494" r="10" fill="#38bdf8"/><circle cx="446" cy="494" r="10" fill="#38bdf8"/>
+  <text x="476" y="499" fill="#ffffff" font-family="ui-monospace,Menlo,monospace" font-size="15">SMALL EXPERT TEAM</text>
+  <rect x="112" y="534" width="976" height="22" rx="11" fill="rgba(255,255,255,0.06)"/>
+  <rect x="112" y="534" width="260" height="22" rx="11" fill="#38bdf8"/>
+  <text x="112" y="588" fill="#7dd3fc" font-family="ui-monospace,Menlo,monospace" font-size="14" font-weight="600">A FRACTION OF THE SPEND</text>
+</svg>
